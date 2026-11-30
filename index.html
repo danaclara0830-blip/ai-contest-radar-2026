@@ -1295,6 +1295,14 @@
         summary:'Synoteca의 공식 LinkedIn 계정이 알린 앱 내 여행 테마 AI 영상 챌린지입니다. Syno AIdea에서 영상 생성·편집 후 Syno Story에 지정 해시태그와 함께 게시하거나 개인 페이지에 공유해 좋아요를 모으는 방식이며, 상위 3명에게 Pro 이용권을 제공합니다. LinkedIn 공지의 약관 링크는 자동화 환경에서 원문 확인이 되지 않아 시작 시각·참가 가능 국가·동률 처리·권리와 데이터 사용 조건은 반드시 공식 T&C에서 확인하세요.',topic:'Syno AIdea로 만든 여행 테마 AI 영상을 앱 내 소셜 피드에 공유해 좋아요 경쟁에 참여',url:'https://www.linkedin.com/company/synoteca/',source:'Synoteca 공식 LinkedIn 회사 계정 게시물 직접 확인 2026-12-01 · 12/31까지·여행 AI 영상·Syno Story/#SynoAIdeaContestDec2026·Pro 3/2/1개월 시상 확인 · 공식 약관 링크/마감 시각/국가·권리 조건 확인 필요',priority:true
       });
     }
+    // 2026-12-01: Seoul Cyber University's official notice verified this student-only, multi-format generative-AI call.
+    if(!contests.some(c=>c.title==='2026 AI 크리에이티브 챌린지 · 서울사이버대학교')){
+      contests.push({
+        region:'domestic',country:'KR',title:'2026 AI 크리에이티브 챌린지 · 서울사이버대학교',org:'서울사이버대학교 빅데이터AI센터 · AI융합대학 · AI크리에이터학과',start:'2026-11-04',end:'2026-12-06',prize:'총 290만원 · 대상 100만원, 최우수 2명 각 50만원, 우수 3명 각 30만원 · 유효 접수 선착순 40명 기념품',prizeValue:290,
+        target:'서울사이버대학교 학부·대학원 재학생 · 학과·전공 무관 · 개인 1인 1작품',output:'생성형 AI 활용 자유 콘텐츠와 기획 의도·제작 과정 증빙 · 영상/애니메이션은 MP4 1~3분·1080p 권장, 이미지·음악·스토리/복합 콘텐츠도 제출 가능',category:['video','image','music','story','art','student','education','generative-ai'],
+        summary:'서울사이버대학교 재학생이 생성형 AI로 자유 주제 콘텐츠를 만드는 통합 공모전입니다. 이미지·영상·음악·스토리 등 매체를 구분하지 않고 결과물, 기획 의도, 제작 과정과 직접 기여를 함께 심사합니다. 영상·애니메이션은 1~3분 MP4(1080p 권장)로 제출할 수 있으며, AI 활용 내역과 소재 출처, 얼굴·음성 사용 허락 여부도 기재해야 합니다. 학교 Gmail 계정으로만 접수할 수 있고 저작권은 출품만으로 주최 측에 이전되지 않습니다.',topic:'생성형 AI로 자신의 아이디어를 이미지·영상·음악·스토리 등 자유 형식 콘텐츠로 구현',url:'https://www.iscu.ac.kr/05_campuslife/01_01_notice_view.asp?Board_Id=302&Page=1&PageSize=10&SeqNo=792595',source:'서울사이버대학교 공식 공지 직접 확인 2026-12-01 · 11/04~12/06·재학생 개인 1작품·총 290만원·자유 형식·AI 활용/창작 과정 심사·학교 계정 접수 조건 확인',priority:true
+      });
+    }
     render();
   </script>
 </body>
