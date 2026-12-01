@@ -1311,6 +1311,14 @@
         summary:'아캐인과 VIVID가 패트와 매트·럭키짱·이카루스 등 제공 IP를 AI 영상으로 재해석하는 공모전입니다. 각 IP의 가이드와 미션을 따라 VIVID에서 제작한 작품 및 프롬프트를 제출하며, 수상작 프롬프트 공개 동의가 필요합니다. 복수 출품은 가능하지만 1개 부문만 수상할 수 있고, IP별 이용 범위와 수상작 권리 조건이 다르므로 출품 전 공식 공모전 페이지·FAQ를 확인하세요. 공식 직접 링크는 확인 필요입니다.',topic:'제공된 캐릭터·스토리 IP를 VIVID AI로 30~120초 영상으로 재해석',url:'https://gcontest.co.kr/front/m/comp/view/38031',source:'Gcontest의 주최·주관 연결 상세와 VIVID 공식 공지 대조 안내를 통해 확인 2026-12-01 · 공식 직접 링크 확인 필요 · 10/30~12/13·AI 영상·30~120초/16:9/720p 이상·작품/프롬프트 제출·총 2,000만원 확인 · IP별 가이드·권리·정확한 마감 시각은 공식 FAQ 확인 필요',priority:true
       });
     }
+    // 2026-12-01: official MetaMorph and TapNow pages confirm the live Winter activation.
+    if(!contests.some(c=>c.title==='MetaMorph × TapNow AI Film Competition · Winter 2026')){
+      contests.push({
+        region:'global',country:'GLOBAL',title:'MetaMorph × TapNow AI Film Competition · Winter 2026',org:'MetaMorph AI Award / TapNow',start:'2026-10-30',end:'2026-12-30',prize:'우승 GBP £500 현금 + 20,000 TapNow credits · Runner-up 10,000 credits · 2027 MetaMorph Award 연간상 후보',prizeValue:500,
+        target:'전 세계 창작자 · 국가·연령·제재 지역 및 권리 조건은 공식 Rules 확인 필요',output:'TapNow로 최종 영상의 50% 이상을 생성한 30초~10분 오리지널 AI 영화 · TapNow Arena 공식 제출',category:['video','film','shorts','art','generative-ai'],
+        summary:'MetaMorph AI Award와 TapNow의 겨울 시즌 AI 영화 공모입니다. TapNow로 최종 영상의 최소 50%를 생성한 30초~10분 오리지널 영화를 TapNow Arena에 제출해야 합니다. 겨울 회차 우승자와 준우승자는 각각 현금·크레딧을 받고 2027년 런던 MetaMorph Award의 Overall TapNow Award 후보가 됩니다. 첫 100명의 유효 제출자에게는 대회 종료 뒤 5,000 TapNow credits를 제공한다고 공지되어 있습니다. 정확한 마감 시간대, 참가 가능 국가, 작품 공개·권리 조건은 공식 Arena와 Rules에서 제출 전 재확인하세요.',topic:'TapNow를 중심 도구로 활용해 나만의 이야기를 30초~10분 AI 단편영화로 구현',url:'https://app.tapnow.ai/event/72',source:'MetaMorph 공식 Winter Activation 페이지 및 TapNow 공식 Arena 이벤트 직접 확인 2026-12-01 · 10/30~12/30 23:59 표기·30초~10분·TapNow 생성 50% 이상·우승 £500+20,000 Tapies/준우승 10,000·첫 100명 5,000 credits 확인 · 시간대/국가·권리 조건 공식 Rules 확인 필요',priority:true
+      });
+    }
     render();
   </script>
 </body>
