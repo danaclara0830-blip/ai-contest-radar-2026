@@ -1434,6 +1434,21 @@
         summary:'세종사이버대학교의 전국민 AI 공모전입니다. AI 창작 트랙은 자유 주제의 미발표 음악·영상·웹툰·이미지와 300자 이내 설명, 사용 도구를 제출하고, AI 활용 트랙은 일상·학교·직장의 문제를 AI로 해결한 경험을 3분 이내 영상으로 소개합니다. AI 창작·AI 활용 부문별 대상은 200만원이며, 공식 접수 페이지에서 세부 규격과 권리 조항을 확인하세요.',topic:'AI와 함께 만든 창작물 또는 AI가 바꾼 일상·학교·직장 경험을 작품으로 공유',url:'https://www.sjcu.ac.kr/aispark/main/index.asp',source:'세종사이버대학교 AI 불씨 공식 접수 페이지 및 코브랜드·위비티 공고 직접 확인 2026-12-02 · 11/23 09:00~12/20 24:00·전 국민·개인/3인 팀·총상금 1,500만원·트랙별 대상 200만원 확인',priority:true
       });
     }
+    // 2026-12-03: organizer rules and public portal notice verified two newly opened calls.
+    if(!contests.some(c=>c.title==='한국벤처투자 스타트업에 날개를! 대국민 AI 영상 공모전')){
+      contests.push({
+        region:'domestic',country:'KR',title:'한국벤처투자 스타트업에 날개를! 대국민 AI 영상 공모전',org:'한국벤처투자(KVIC)',start:'2026-12-02',end:'2026-12-29',prize:'총 500만원 · 2개 부문 대상 각 100만원, 최우수 각 60만원, 우수 6편 각 30만원',prizeValue:500,
+        target:'대한민국 국민 누구나 · 개인 또는 3인 이하 팀 · 1인/팀당 1편',output:'생성형 AI로 만든 1분 내외 세로형(9:16) 1080×1920 이상 MP4 권장 영상 · 온라인 신청서 제출',category:['video','shorts','ad','social','education','generative-ai'],
+        summary:'한국벤처투자가 모태펀드와 벤처투자 정책을 국민 눈높이에서 설명하는 생성형 AI 세로 영상 공모전을 엽니다. 정책이해(모태펀드·벤처스튜디오) 또는 성과확산(지역성장·가치확산·글로벌 벤처투자) 다섯 주제 중 하나를 택할 수 있습니다. 영상에는 AI 활용 문구를 3초 이상, 한국벤처투자 CI를 넣어야 하며 실존 기업·인물 사용은 불가합니다.',topic:'모태펀드와 벤처투자가 스타트업 성장에 만드는 가치를 1분 AI 세로 영상으로 알리기',url:'https://www.kvic.or.kr/notice/kvic-notice/other-notice?pageNo=1&searchType=all&searchWord=&id=5251',source:'한국벤처투자/벤처투자종합포털 공식 공지 직접 확인 2026-12-03 · 12/2~12/29·전 국민 개인/3인 팀·1분 9:16 1080×1920·AI 고지 3초/CI 삽입·총 500만원 확인',priority:true
+      });
+    }
+    if(!contests.some(c=>c.title==='SYNTX.AI Wish Come True AI Short Film Contest 2026')){
+      contests.push({
+        region:'global',country:'GLOBAL',title:'SYNTX.AI Wish Come True AI Short Film Contest 2026',org:'SYNTX.AI',start:'2026-12-01',end:'2026-12-15',prize:'총 USD $30,000 · 1위 $8,000, 2위 $5,000, 3위 $3,000, 4~5위 각 $2,000, 6~10위 각 $1,000 + 11~20위 Ultra Elite 2개월',prizeValue:30000,
+        target:'활성 SYNTX.AI 구독자 누구나 · 국가·연령 제한 없음 · 개인/팀, 참가자당 최대 2편',output:'대회 기간 중 SYNTX.AI로 모든 이미지·영상·캐릭터 음성을 생성한 1~3분 MP4/MOV 단편 · Instagram/YouTube/Threads 공개 게시와 공식 폼 제출',category:['video','film','shorts','story','social','art','generative-ai'],
+        summary:'SYNTX.AI의 연말 글로벌 AI 단편영화 공모입니다. 새해 소원이 예상 밖의 방식으로 이루어지는 이야기를 인물·소원·반전·수습·결말의 다섯 비트로 완성해야 합니다. 모든 생성 요소는 12월 1~15일 동안 SYNTX.AI에서 만들고, 공식 로고·@syntx_global 태그·“Film made with SYNTX.AI” 문구·#filmsyntxai를 포함해 Instagram·YouTube·Threads에 공개한 뒤 게시물 스크린샷과 함께 접수해야 합니다.',topic:'예상치 못한 방식으로 이루어진 새해 소원을 1~3분 완결형 AI 단편영화로 만들기',url:'https://contest.syntx.ai/contest/rules',source:'SYNTX.AI 공식 Contest Rules·공식 Contest 랜딩 직접 확인 2026-12-03 · 12/1~12/15 12:00 GMT+3·활성 구독자 글로벌·1~3분·SYNTX.AI 전체 생성·SNS 공개/폼 제출·총 $30,000 확인',priority:true
+      });
+    }
     render();
   </script>
 </body>
