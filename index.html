@@ -1311,6 +1311,13 @@
         summary:'아캐인과 VIVID가 패트와 매트·럭키짱·이카루스 등 제공 IP를 AI 영상으로 재해석하는 공모전입니다. 각 IP의 가이드와 미션을 따라 VIVID에서 제작한 작품 및 프롬프트를 제출하며, 수상작 프롬프트 공개 동의가 필요합니다. 복수 출품은 가능하지만 1개 부문만 수상할 수 있고, IP별 이용 범위와 수상작 권리 조건이 다르므로 출품 전 공식 공모전 페이지·FAQ를 확인하세요. 공식 직접 링크는 확인 필요입니다.',topic:'제공된 캐릭터·스토리 IP를 VIVID AI로 30~120초 영상으로 재해석',url:'https://gcontest.co.kr/front/m/comp/view/38031',source:'Gcontest의 주최·주관 연결 상세와 VIVID 공식 공지 대조 안내를 통해 확인 2026-12-01 · 공식 직접 링크 확인 필요 · 10/30~12/13·AI 영상·30~120초/16:9/720p 이상·작품/프롬프트 제출·총 2,000만원 확인 · IP별 가이드·권리·정확한 마감 시각은 공식 FAQ 확인 필요',priority:true
       });
     }
+    // 2026-12-03: VIVID's organizer notice URL was directly confirmed; retain the platform listing only as corroboration.
+    const vividReplay = contests.find(c=>c.title==='제2회 VIVID AI 영상 공모전 · VIVID RE:PLAY');
+    if(vividReplay){
+      vividReplay.url='https://vivid.ing/support/notice/68?category=CONTEST';
+      vividReplay.summary='아캐인과 VIVID가 패트와 매트·럭키짱·이카루스 등 제공 IP를 AI 영상으로 재해석하는 공모전입니다. 각 IP의 가이드와 미션을 따라 VIVID에서 제작한 작품 및 프롬프트를 제출하며, 수상작 프롬프트 공개 동의가 필요합니다. 복수 출품은 가능하지만 1개 부문만 수상할 수 있고, IP별 이용 범위와 수상작 권리 조건이 다르므로 출품 전 공식 공지와 FAQ를 확인하세요.';
+      vividReplay.source='VIVID 공식 공지 직접 확인 및 Gcontest·ThinkGood 상세 교차 확인 2026-12-03 · 10/30 11:00~12/13 23:59·AI 영상·30~120초/16:9/720p 이상·작품/프롬프트 제출·총 2,000만원(1등 500만원) 확인 · IP별 가이드·권리 조건은 공식 FAQ 확인 필요';
+    }
     // 2026-12-01: official MetaMorph and TapNow pages confirm the live Winter activation.
     if(!contests.some(c=>c.title==='MetaMorph × TapNow AI Film Competition · Winter 2026')){
       contests.push({
