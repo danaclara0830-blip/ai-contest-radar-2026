@@ -1631,6 +1631,14 @@
         summary:'Magnific와 Kling이 여는 산타 오디션 콘셉트의 글로벌 AI 영화 공모입니다. Magnific의 Santa Auditions Space를 복제해 Kling 4.0으로 영상을 만들고, #SantaByMagnific·@magnific_ai·@klingai_official 태그 및 공모전 출품 고지를 포함해 Instagram에 공개한 뒤 Magnific에서 별도 최종 접수를 해야 합니다. 게시만으로는 접수되지 않으며, 제작 워크플로 증빙과 원본 내보내기 파일을 보관해야 합니다. 조회수·좋아요는 심사에 반영되지 않습니다.',topic:'가상의 산타 후보가 벌이는 15~60초 AI 오디션 영화를 Kling 4.0으로 제작',url:'https://www.magnific.com/santa-auditions',source:'Magnific 공식 Santa Auditions 랜딩·Official Rules 직접 확인 2026-12-05 · 12/4~12/25·글로벌 성년·Kling 4.0 in Magnific·15~60초/720p·Instagram 공개 태그+Magnific 최종 접수·총 USD 50,000·1/14 발표 확인',priority:true
       });
     }
+    // 2026-12-05: official AIFC rules verified this social-first, recurring AI-film challenge.
+    if(!contests.some(c=>c.title==='AIFC 15/15 AI Film Challenge · Script No.01')){
+      contests.push({
+        region:'global',country:'GLOBAL',title:'AIFC 15/15 AI Film Challenge · Script No.01',org:'AIFC · AI Film Contest Directory',start:'2026-12-01',end:'2026-12-15',prize:'현금 상금 없음 · Audience Award·Jury Award 공식 로렐, AIFC 홈페이지·@aifc.news 피처 및 영구 아카이브',prizeValue:0,
+        target:'무료 AIFC 회원 누구나 · 합법적으로 게시·제출 가능한 창작자 · 공개 규정상 연령·국가 제한 미기재',output:'AIFC 지정 2줄 대사를 포함한 약 15초(크레딧 포함 최대 25초) AI 영상 · 세로 9:16 권장 · YouTube·Instagram·TikTok 공개 게시 후 링크·스틸·도구 시트 제출',category:['video','film','shorts','art','social','generative-ai'],
+        summary:'AIFC가 매월 1일과 16일에 같은 짧은 스크립트를 공개하고 15일 동안 각자의 AI 영상으로 완성하는 반복형 챌린지입니다. Script No.01은 지정 대사의 의미를 유지해야 하며, AI가 이미지 제작의 핵심이어야 합니다. #AIFC1515와 @aifc.news를 넣어 YouTube·Instagram·TikTok 중 한 곳에 공개 게시한 뒤 무료 AIFC 계정에서 링크·스틸·사용 도구와 제작 과정 요약을 제출해야 합니다. 현금상은 없고, 수상작은 로렐·공식 채널 피처를 받습니다.',topic:'동일한 2줄 대사를 바탕으로 각자의 스타일과 반전을 담은 15초 AI 단편영화 제작',url:'https://aifc.news/15',source:'AIFC 공식 15/15 규정 페이지 직접 확인 2026-12-05 · 12/1~12/15 23:59 UTC·글로벌 무료·약 15초/최대 25초·AI 이미지 핵심·SNS 공개+도구 시트 제출·현금상 없음/로렐·피처 제공 확인',priority:true
+      });
+    }
     render();
   </script>
 </body>
