@@ -1663,6 +1663,10 @@
         summary:'YBM 수능 영어 전문 교재 ‘부스터’를 홍보하는 AI 광고 영상 공모전입니다. 부스터 BI와 교재 표지 1권 이상을 영상에 넣고, 상업 이용 가능한 생성형 AI를 사용해야 합니다. Instagram에는 @ybmjunior 태그를 달아 전체 공개로 게시하고, YouTube도 전체 공개가 필요합니다. 영상과 제작 과정 증빙의 합계는 200MB 이하이며, 타 공모전 출품·수상작은 낼 수 없습니다.',topic:'수능 영어 교재 부스터의 장점과 학습 경험을 5~30초 생성형 AI 광고 영상으로 표현',url:'https://ybmbooksam.com/s/i7l',source:'YBM 공식 접수 링크를 안내한 486 STUDIO·캠펑·곰랩 공고 교차 확인 2026-12-06 · 11/26~12/20·14세 이상·1인 1작품·5~30초/1080p·SNS 전체공개+과정 캡처 5장·총 500만원 확인 · 공식 접수 링크의 정확한 마감 시각·권리 조항은 제출 전 재확인 필요',priority:true
       });
     }
+    // A few organizer updates are intentionally appended above so their newer
+    // metadata wins.  Render one card per exact contest title.
+    const latestByTitle = new Map(contests.map(contest => [contest.title, contest]));
+    contests.splice(0, contests.length, ...latestByTitle.values());
     render();
   </script>
 </body>
