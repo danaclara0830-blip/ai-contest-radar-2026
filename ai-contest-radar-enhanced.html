@@ -1665,6 +1665,9 @@
     }
     // A few organizer updates are intentionally appended above so their newer
     // metadata wins.  Render one card per exact contest title.
+    // 2026-12-06: K-water's official notice confirms the registration window opened on Nov 20.
+    const kWaterContest = contests.find(contest => contest.title === '2026 제5회 대국민 K-water AI 경진대회');
+    if(kWaterContest) kWaterContest.start = '2026-11-20';
     const latestByTitle = new Map(contests.map(contest => [contest.title, contest]));
     contests.splice(0, contests.length, ...latestByTitle.values());
     render();
