@@ -1715,6 +1715,14 @@
         summary:'과기정통부·NIA가 주최하고 카카오가 주관하는 실전 AI 에이전트 공모전입니다. 업무 자동화·정보 탐색, 이동·소비·생활 관리, 새로운 에이전트 서비스 중 하나의 문제를 해결하는 에이전트나 MCP를 만들면 됩니다. 신청 후 AIFactory 빌더 플랫폼에 배포하고 12월 11일 15:00까지 작품을 등록해야 하며, 기존 다른 공모전 출품작은 참가할 수 없습니다.',topic:'업무·생활 속 문제를 해결하는 AI 에이전트 또는 MCP 서비스를 직접 기획·개발',url:'https://aifactory.space/ko/competitions/9323',source:'과학기술정보통신부·NIA 주최, 카카오 주관 공식 홍보 공문 및 AIFactory 안내 페이지 확인 2026-12-08 · 11/27 14:00~12/11 15:00·19세 이상·개인/10인 팀·AI 에이전트/MCP·총 4,000만원 확인 · 플랫폼 상세 규정/권리 조건 제출 전 재확인',priority:true
       });
     }
+    // 2026-12-08: newly opened government-backed local-business AI short-form call.
+    if(!contests.some(c=>c.title==='2026 지역 중소기업 숏폼 영상 공모전 · 우리 지역 알짜 챔피언')){
+      contests.push({
+        region:'domestic',country:'KR',title:'2026 지역 중소기업 숏폼 영상 공모전 · 우리 지역 알짜 챔피언',org:'중소벤처기업부 / 중소기업기술정보진흥원·한국전파진흥협회',start:'2026-12-04',end:'2026-12-24',prize:'총 6,000만원 · AI 영상 대상 400만원, 최우수 2점 각 300만원, 우수 4점 각 200만원, 장려 5점 각 100만원 외',prizeValue:6000,
+        target:'대한민국 국민 누구나 · 개인 또는 3인 이내 팀 · 지역 중소기업 임직원도 참여 가능',output:'직접 섭외한 지역 중소기업을 소개하는 1~2분 세로형 AI 영상 · 9:16·FHD(1080×1920) 이상·MP4/AVI/MOV · 신청서·기획안·원본 영상·기업 동의서(또는 재직증명서) 온라인 제출',category:['video','shorts','ad','brand','social','generative-ai'],
+        summary:'중소벤처기업부와 전문기관이 지역 중소기업의 성장 이야기·기술·제품·기업문화·지역 기여를 알리는 숏폼을 모집합니다. AI 영상 부문은 직접 촬영 없이 AI로 생성한 영상으로, 소재 기업의 동의서가 필요합니다(기업 임직원이 직접 출품하면 재직증명서로 대체). 지역산업육성사업 지원기업을 소재로 하면 우대하며, 수상작은 공익 홍보 및 소재 기업 홍보에 활용될 수 있습니다.',topic:'우리 지역 중소기업의 숨은 성장·기술·제품 가치를 1~2분 생성형 AI 세로 숏폼으로 소개',url:'https://www.rapa.or.kr/ft/ny/bd04/view.do?boardSeq=7670',source:'한국전파진흥협회(RAPA) 공식 공고 직접 확인 2026-12-08 · 12/4~12/24 12:00·전 국민/3인 팀·AI 영상 1~2분 세로형 FHD·AI 부문 대상 400만원 포함 총 6,000만원·Google Form 접수 확인',priority:true
+      });
+    }
     // 2026-12-06: K-water's official notice confirms the registration window opened on Nov 20.
     const kWaterContest = contests.find(contest => contest.title === '2026 제5회 대국민 K-water AI 경진대회');
     if(kWaterContest) kWaterContest.start = '2026-11-20';
