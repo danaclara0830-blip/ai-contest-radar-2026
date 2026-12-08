@@ -1726,6 +1726,14 @@
     // 2026-12-06: K-water's official notice confirms the registration window opened on Nov 20.
     const kWaterContest = contests.find(contest => contest.title === '2026 제5회 대국민 K-water AI 경진대회');
     if(kWaterContest) kWaterContest.start = '2026-11-20';
+    // 2026-12-08: official KreatorFlow social short-form challenge.
+    if(!contests.some(c=>c.title==='KreatorFlow Christmas Showdown 2026')){
+      contests.push({
+        region:'global',country:'글로벌',title:'KreatorFlow Christmas Showdown 2026',org:'KreatorFlow',start:'2026-12-03',end:'2026-12-25',prize:'최대 1,000,000 KreatorFlow 크레딧 · 피날레 250명 885,000 크레딧 + 일일 Top 25 각일 5,000 크레딧 · 워터마크 보너스 25%',prizeValue:0,
+        target:'KreatorFlow Creator 이상 유료 플랜 또는 승인된 Creator Partner · Discord 연동 · 1인 1계정',output:'KreatorFlow 계정으로 만든 새 크리스마스 AI 영상 · TikTok·Instagram·Facebook·YouTube Shorts 중 지정 계정에 매일 1편 공개하고 링크·스크린샷 제출',category:['video','shorts','social','ad','generative-ai'],
+        summary:'KreatorFlow의 크리스마스 SNS AI 영상 챌린지입니다. 12월 3~25일 매일 새 영상을 한 편씩 공개·제출하며, 캡션에 ‘Made with KreatorFlow’와 #kreatorflowshowdown을 넣어야 합니다. 12월 5일 게시분부터는 조회수가 순위를 정하지 않지만 게시 24시간 후 1,000회 이상 조회되어야 심사 대상이며, 제작 품질·스토리·유머·도구 활용·주제·독창성으로 KreatorFlow 팀이 평가합니다. 게시·제출은 같은 UTC 날짜여야 하고, 상금 지급 시점에도 자격 플랜을 유지해야 합니다.',topic:'KreatorFlow로 만든 크리스마스 AI 영상을 매일 SNS 숏폼으로 공개해 제작력과 스토리텔링으로 경쟁',url:'https://kreatorflow.ai/christmas-showdown',source:'KreatorFlow 공식 Christmas Showdown 랜딩 직접 확인 2026-12-08 · 12/3~12/25·Creator 이상/Creator Partner·4개 SNS 숏폼 공개·1,000뷰 심사 진입·최대 100만 크레딧 확인',priority:true
+      });
+    }
     const latestByTitle = new Map(contests.map(contest => [contest.title, contest]));
     contests.splice(0, contests.length, ...latestByTitle.values());
     render();
